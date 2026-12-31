@@ -1,22 +1,25 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Git Branching Assignment</title>
+    <title>Post Dashboard</title>
     <link rel="stylesheet" href="index.css">
 </head>
 <body>
-
-    <div class="card">
-        <h1>Git Branching Practice</h1>
-        <p>
-            This project demonstrates Git branches,
-            clean merges, merge conflicts, and conflict resolution.
+    <header class="page-header">
+        <h1>Post Dashboard</h1>
+        <p class="subtitle">
+            Browse posts fetched from JSONPlaceholder. Edit a post's title or delete a post.
         </p>
-        <button>Learn More</button>
-    </div>
+        <p class="post-count" id="post-count" aria-live="polite"></p>
+    </header>
 
+    <main>
+        <p class="status" id="status" role="status" aria-live="polite">Loading posts...</p>
+        <section class="posts-grid" id="posts-grid" aria-label="Posts"></section>
+    </main>
+
+    <script src="script.js"></script>
 </body>
 </html>
